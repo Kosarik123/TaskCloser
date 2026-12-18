@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Закрыть приложения</string>
+    <string name="title">Недавние приложения</string>
+    <string name="hint">Стрелка ВВЕРХ — закрыть приложение · OK — открыть · Меню — закрыть все</string>
+    <string name="close_all">Закрыть все</string>
+    <string name="grant_access">Выдать доступ</string>
+    <string name="need_access">Нужен доступ к статистике использования. Нажмите «Выдать доступ» и включите его для этого приложения.</string>
+    <string name="no_settings">На этом устройстве нет экрана выдачи доступа</string>
+    <string name="empty">Нет недавних приложений</string>
+    <string name="closed_n">Закрыто приложений: %d</string>
+</resources>
